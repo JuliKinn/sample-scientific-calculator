@@ -3,7 +3,7 @@ function backspace(calc) {
   calc.display.value = calc.display.value.substring(0, size - 1);
 }
 
-/* Creating function to calculate factorial of element */
+/* Creating function to calculate the factorial of element */
 function calculate(calc) {
 
   /* Check if function include ! character then
